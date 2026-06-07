@@ -53,5 +53,6 @@ require("lazy").setup({
         }
     },
 }, {
+    rocks = { enabled = false },
     dev = { path = "~/src/kiriDevs/", },
 })
