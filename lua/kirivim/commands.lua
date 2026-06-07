@@ -1,3 +1,8 @@
+local function _mkCommand(names, executor, opts)
+    if opts == nil then opts = {}; end;
+    for _, name in ipairs(names) do vim.api.nvim_create_user_command(name, executor, opts); end
+end
+
 local function reap_buffers()
     local active_bufs = {}
     for _, tab in pairs(vim.api.nvim_list_tabpages()) do
@@ -22,4 +27,5 @@ local function reap_buffers()
         .. dels_attempted - dels_succeeded .. " were spared."
     );
 end
-for _, alias in ipairs({ "BufReap", "ReapBufs" }) do vim.api.nvim_create_user_command(alias, reap_buffers, {}); end;
+
+_mkCommand({ "BufReap", "ReapBufs" }, reap_buffers)
