@@ -10,7 +10,11 @@ vim.keymap.set("n", "<leader>t", vim.cmd.term)
 vim.keymap.set("t", "<Esc>", "<C-\\><C-n>")
 vim.keymap.set("t", "<C-^>", "<Esc>") -- Be able to send ESC for interactivity
 
--- Unbind / Override undesired default binds
+-- Used to override undesired default binds (which can't be unbound)
 local nop = function() end
+
+-- Make "." (repeat last edit) less prone to accidental import
 vim.keymap.set("n", ".", nop)
+vim.keymap.set("n", "<leader>.", ".")
+
 vim.keymap.set("i", "<C-@>", nop) -- <C-@> = <C-Space> = re-insert
