@@ -48,8 +48,8 @@ local customLsConfigs = {
         settings = { rust_analyzer = {
             ["check.command"] = "clippy",
         }},
-    }
-    -- TODO: gdscript?
+    },
+    gdscript = {}
 }
 
 return {
