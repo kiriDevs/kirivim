@@ -1,6 +1,6 @@
 -- Visual Options
 vim.opt.number = true
-vim.opt.numberwidth = 6
+vim.opt.numberwidth = 4
 vim.opt.colorcolumn = { 80, 120 }
 vim.opt.cursorline = true;
 
