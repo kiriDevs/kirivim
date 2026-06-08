@@ -18,6 +18,7 @@ end
 
 create_filetype({ "*.typ" }, "typst")
 create_filetype({ "bun.lock" }, "json5")
+create_filetype({ "tsconfig.json" }, "json5")
 create_filetype({ "*.hypr" }, "hyprlang", function()
     vim.opt.wrap = false
 end)
