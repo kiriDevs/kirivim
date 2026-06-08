@@ -47,7 +47,12 @@ local customLsConfigs = {
         cmd = { "lua-language-server" },
         filetypes = { "lua" },
         settings = { Lua = {
-            ["diagnostics.globals"] = { "vim" },
+            diagnostics = {
+                globals = { "vim" },
+            },
+            workspace = {
+                library = vim.api.nvim_get_runtime_file("", true),
+            },
         }},
     },
     rust_analyzer = {
