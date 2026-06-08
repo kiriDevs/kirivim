@@ -15,6 +15,9 @@ for many plugin actions, and a couple things I personally think are convenient.
 > [!TIP]
 > kiriVim's default `<leader>` key is ` ` (space).
 
+> [!TIP]
+> `mode` = `cmp` means "when `nvim-cmp`s auto-complete popup is active"
+
 mode     | bind              | result
 -------- | ----------------- | -------------------------------------------------
 normal   | `<leader>x`       | `:Ex` (opens `netrw` explorer)
@@ -37,7 +40,7 @@ terminal | `<C-^>`           | Sends `<Esc>` to the terminal
 
 ## Removed / NoOp-Overridden Keybinds
 
-These are all keybinds kiriVim either removes (`vim.keymap.del`), or overrides
+These are all default keybinds kiriVim either removes (`vim.keymap.del`), or overrides
 with a no-op (`function() end`) if they are built-in. The reason for this
 generally is that I, personally, find them to be annoying, i.e. because of
 common (or very "annoying to recover from") accidental triggers.

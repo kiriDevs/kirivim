@@ -11,10 +11,15 @@ This is current Neovim configuration, written in lua, using lazy.nvim.
 - **Package Manager:** [`lazy.nvim`](https://github.com/folke/lazy.nvim)
 - **Colorscheme:** [`tokyonight` (Storm)](https://github.com/folke/tokyonight.nvim)
 - Syntax Highlighting with [TreeSitter](https://github.com/nvim-treesitter/nvim-treesitter)
-- LSP support with [`mason-lspsetup`](https://github.com/williamboman/mason-lspconfig.nvim)
-- Automatic Code Completion
-  - LSP servers via [`nvim-cmp`](https://github.com/hrsh7th/nvim-cmp)
-- Minimal keybinds ([full list](/keybinds.md))
+- LSP Servers
+  - Installed via [`mason-lspconfig.nvim`](https://github.com/mason-org/mason-lspconfig.nvim)
+  - Configured with LSP servers via [`nvim-lspconfig`](https://github.com/neovim/nvim-lspconfig)
+  - Used via the Neovim built-in `vim.lsp`-client
+- Automatic Code Completion via [`nvim-cmp`](https://github.com/hrsh7th/nvim-cmp)
+  - Via language servers (LSP)
+  - From file context
+  - [`LuaSnip`](https://github.com/L3MON4D3/LuaSnip) via [`cmp_luasnip`](https://github.com/saadparwaiz1/cmp_luasnip)
+- Near-default keybinds ([full list of changes](/keybinds.md))
 
 *more [below](#also-included)*
 
