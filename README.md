@@ -42,9 +42,3 @@ to the [key points](#key-points).
 - Fuzzy Finding with [Telescope](https://github.com/nvim-telescope/telescope.nvim)
 - [`gitsigns.nvim`](https://github.com/lewis6991/gitsigns.nvim)
 - [`undotree`](https://github.com/mbbill/undotree)
-
-## Thanks
-
-While a bunch of things have changed in the meantime, the original form of this
-configuration was heavily based on
-[@ThePrimeagen's configuration as of commit `f715b0`](https://github.com/ThePrimeagen/neovimrc/tree/f715b041310f89b11e68884c605b2b5d7a3f162b).
