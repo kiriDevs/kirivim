@@ -10,24 +10,6 @@ end
 
 return {
     {
-        "github/copilot.vim",
-        config = function()
-            vim.g.copilot_no_tab_map = true -- Do not bind to <Tab>
-            vim.cmd.Copilot("setup")
-        end,
-        cmd = "Copilot",
-        keys = {
-            { "<leader>c+", function() vim.cmd.Copilot("enable") end },
-            { "<leader>c-", function() vim.cmd.Copilot("disable") end },
-            { "<leader>cs", function() vim.cmd.Copilot("status") end },
-            { "<leader>c!", function() vim.cmd.Copilot("setup") end },
-            {
-                "<C-Return>", "copilot#Accept('')", expr = true, mode = "i",
-                replace_keycodes = false -- Prevents weird trailing characters
-            },
-        }
-    },
-    {
         "hrsh7th/nvim-cmp",
         dependencies = {
             "hrsh7th/cmp-nvim-lsp",

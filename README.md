@@ -14,7 +14,6 @@ This is current Neovim configuration, written in lua, using lazy.nvim.
 - LSP support with [`mason-lspsetup`](https://github.com/williamboman/mason-lspconfig.nvim)
 - Automatic Code Completion
   - LSP servers via [`nvim-cmp`](https://github.com/hrsh7th/nvim-cmp)
-  - GitHub Copilot via [`copilot.vim`](https://github.com/github/copilot.vim)
 - Minimal keybinds ([full list](/keybinds.md))
 
 *more [below](#also-included)*
