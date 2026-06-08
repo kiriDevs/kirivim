@@ -17,6 +17,13 @@ local dependant_servers = {
     kotlin_language_server = { "kotlin" },
 }
 
+--- Returns the name of an LSP client's signcolumn claim
+--- @param client vim.lsp.Client The client to get the signcolumn claim name for.
+--- @return string name The name of the signcolumn claim for the client.
+local function get_lsp_scclaim_name(client)
+    return "lsp:" .. client.name .. "#" .. tostring(client.id);
+end
+
 -- Add applicable dependant servers to install_list
 local function dependencies_met(dep)
     if type(dep) == "table" then
@@ -77,10 +84,16 @@ return {
         local sc_exists, sc = pcall(require, "signcolumn");
         if not sc_exists then return; end;
         vim.api.nvim_create_autocmd({ "LspAttach" }, {
-            callback = function(event) sc.ClaimBuf(event.buf, "lsp", 2); end,
+            callback = function(event)
+                local client = vim.lsp.get_client_by_id(event.data.client_id);
+                sc.ClaimBuf(event.buf, get_lsp_scclaim_name(client), 2);
+            end,
         });
         vim.api.nvim_create_autocmd({ "LspDetach" }, {
-            callback = function(event) sc.ReleaseBuf(event.buf, "lsp"); end,
+            callback = function(event)
+                local client = vim.lsp.get_client_by_id(event.data.client_id);
+                sc.ReleaseBuf(event.buf, get_lsp_scclaim_name(client), 2);
+            end,
         });
     end,
     opts = function()
