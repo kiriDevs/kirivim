@@ -17,5 +17,14 @@ return {
             vim.cmd.colorscheme("tokyonight-storm")
         end
     },
-    { "catppuccin/nvim", name = "catppuccin", lazy = true },
+    {
+        "catppuccin/nvim",
+        name = "catppuccin",
+        lazy = true,
+        opts = {
+            styles = {
+                comments = {}
+            }
+        },
+    },
 }
