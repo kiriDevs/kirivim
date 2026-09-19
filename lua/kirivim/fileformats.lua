@@ -21,7 +21,7 @@ end
 create_filetype({ "*.hypr" }, "hyprlang", function()
     vim.opt.wrap = false
 end)
-create_filetype({ "*.nix" }, "nix", function()
+create_filetype({ "*.nix" }, nil, function()
     vim.opt.wrap = false
     vim.opt.shiftwidth = 2
 end)
