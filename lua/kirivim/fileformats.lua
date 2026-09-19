@@ -18,7 +18,6 @@ local create_filetype = function(patterns, filetype, side_effect)
     })
 end
 
-create_filetype({ "*.typ" }, "typst")
 create_filetype({ "*.hypr" }, "hyprlang", function()
     vim.opt.wrap = false
 end)
