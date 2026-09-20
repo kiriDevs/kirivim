@@ -25,8 +25,17 @@ create_filetype({ "*.nix" }, nil, function()
     vim.opt.wrap = false
     vim.opt.shiftwidth = 2
 end)
--- JS/TS with only 2 spaces
-create_filetype({ "tsconfig.json", "bun.lock" }, "json5")
+
+-- If you are unfamiliar, I present to you:
+-- THE JavaScript/TypeScript ECOSYSTEM
+create_filetype(
+    -- These JSON configuration files:
+    { "bun.lock", "tsconfig.json", "turbo.json" },
+    "jsonc", -- … all allow comments, for which there's jsonc (JSON+comments) …
+    function() vim.opt.syntax = "json5" end -- … but also trailing commas!
+    -- On the LSP side, `jsonls` handles this using the files' `$schema`.
+)
+-- Other than that, it uses only 2 spaces fairly widely.
 create_filetype({ "*.js", "*.ts", "*.jsx", "*.tsx", "*.json" }, nil, function()
     vim.opt.shiftwidth = 2
 end)
