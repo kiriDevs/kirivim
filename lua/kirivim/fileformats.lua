@@ -8,7 +8,7 @@ local create_filetype = function(patterns, filetype, side_effect)
             local se_type = type(side_effect)
             if se_type == "function" then
                 side_effect()
-            elseif not se_type == "nil" then
+            elseif se_type ~= "nil" then
                 print(
                     "kirivim:fileformats: " .. filetype .. ": "
                     .. "Invalid type(side_effect) = " .. se_type
