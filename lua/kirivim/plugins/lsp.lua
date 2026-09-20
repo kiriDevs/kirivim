@@ -61,7 +61,17 @@ local customLsConfigs = {
             ["check.command"] = "clippy",
         }},
     },
-    gdscript = {}
+    jsonls = {
+        settings = { json = {
+            schemas = {
+                {
+                    fileMatch = { "bun.lock" },
+                    url = "https://json.schemastore.org/bun-lock.json",
+                },
+            },
+        }}
+    },
+    gdscript = {},
 }
 
 return {
