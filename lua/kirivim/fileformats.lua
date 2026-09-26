@@ -30,7 +30,7 @@ end)
 -- THE JavaScript/TypeScript ECOSYSTEM
 create_filetype(
     -- These JSON configuration files:
-    { "bun.lock", "tsconfig.json", "turbo.json" },
+    { "bun.lock", "tsconfig.json", "*.tsconfig.json", "turbo.json" },
     "jsonc", -- … all allow comments, for which there's jsonc (JSON+comments) …
     function() vim.opt.syntax = "json5" end -- … but also trailing commas!
     -- On the LSP side, `jsonls` handles this using the files' `$schema`.
