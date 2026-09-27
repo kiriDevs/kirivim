@@ -109,7 +109,7 @@ return {
             callback = function(event)
                 local client = vim.lsp.get_client_by_id(event.data.client_id);
                 --- @cast client vim.lsp.Client -- This is safe because we get a known-good ID
-                sc.ReleaseBuf(event.buf, get_lsp_scclaim_name(client), 2);
+                sc.ReleaseBuf(event.buf, get_lsp_scclaim_name(client));
             end,
         });
     end,
