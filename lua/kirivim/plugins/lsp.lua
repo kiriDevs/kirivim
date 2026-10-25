@@ -27,7 +27,7 @@ end
 -- Add applicable dependant servers to install_list
 local function dependencies_met(dep)
     if type(dep) == "table" then
-        for _, entry in pairs(dep) do
+        for _, entry in ipairs(dep) do
             if not dependencies_met(entry) then return false end
         end
         return true
