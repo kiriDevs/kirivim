@@ -1,7 +1,7 @@
 -- Language Servers to always install
 local install_servers = {
     "lua_ls", "bashls",
-    "html", "tsc" --[[ TypeScript ]],
+    "html", "cssls", "tsc" --[[ TypeScript ]],
     "jsonls", "taplo" --[[ TOML ]], "yamlls",
 }
 
