@@ -34,6 +34,8 @@ normal   | `<leader>sh`      | Opens Telescope to *s*earch through *h*elp
 normal   | `<leader>dg`      | Display diagnostics float(ing window)
 cmp      | `<C-k>`           | Selects previous completion item
 cmp      | `<C-j>`           | Selects next completion item
+cmp      | `<C-S-k>`         | Scroll selected element documentation up
+cmp      | `<C-S-j>`         | Scroll selected element documentation down
 cmp      | `<C-l>`           | Confirms selectied completion item
 terminal | `<Esc>`           | `<C-\><C-n>` (exits TERMINAL mode)
 terminal | `<C-^>`           | Sends `<Esc>` to the terminal

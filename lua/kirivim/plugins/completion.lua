@@ -35,7 +35,9 @@ return {
                 mapping = cmp.mapping.preset.insert({
                     ["<C-k>"] = cmp.mapping.select_prev_item(cmpSelect),
                     ["<C-j>"] = cmp.mapping.select_next_item(cmpSelect),
-                    ["<C-l>"] = cmp.mapping.confirm({ select = true })
+                    ["<C-S-k>"] = cmp.mapping.scroll_docs(-1),
+                    ["<C-S-j>"] = cmp.mapping.scroll_docs(1),
+                    ["<C-l>"] = cmp.mapping.confirm({ select = true }),
                 })
             })
 
