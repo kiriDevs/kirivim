@@ -21,6 +21,7 @@ return {
         close_if_last_window = true,
     },
     keys = {
+        { "<leader><Tab>t", mkNeotree({ "source=last", "focus" }) };
         { "<leader>tf", mkNeotree({ "filesystem", "show", "toggle" }) },
         { "<leader>tb", mkNeotree({ "buffers", "show", "toggle" }) },
         { "<leader>tg", mkNeotree({ "git_status", "show", "toggle" }) },
