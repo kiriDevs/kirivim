@@ -24,7 +24,7 @@ normal   | `<leader>x`       | `:Ex` (opens `netrw` explorer)
 normal   | `<leader>q`       | `:q` (closes the current buffer)
 normal   | `<leader>Q`       | `:bdelete` (deletes the current buffer)
 normal   | `<leader>H`       | `:nohlsearch` (stops highlighting search results)
-normal   | `<leader>t`       | `:term` (opens a terminal buffer)
+normal   | `<leader>T`       | `:term` (opens a terminal buffer)
 normal   | `<leader>u`       | `:UndotreeToggle` (Toggles an undotree pane)
 normal   | `<leader><Tab>u`  | Jump to existing undotree pane
 normal   | `<leader>sf`      | Opens Telescope to *s*earch for *f*iles
