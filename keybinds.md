@@ -31,6 +31,11 @@ normal   | `<leader>sf`      | Opens Telescope to *s*earch for *f*iles
 normal   | `<leader>ss`      | Opens Telescope's live-grep menu
 normal   | `<leader>sb`      | Opens Telescope to *s*earch through *b*uffers
 normal   | `<leader>sh`      | Opens Telescope to *s*earch through *h*elp
+normal   | `<leader>tf`      | Opens Neo*t*ree on *f*ilesystem source
+normal   | `<leader>tb`      | Opens Neo*t*ree on *b*uffer source
+normal   | `<leader>tg`      | Opens Neo*t*ree on *g*it_status source
+normal   | `<leader>ts`      | Opens Neo*t*ree on document_*s*ymbols source
+normal   | `<leader><Tab>t`  | Jump to existing Neotree pane
 normal   | `<leader>dg`      | Display diagnostics float(ing window)
 cmp      | `<C-k>`           | Selects previous completion item
 cmp      | `<C-j>`           | Selects next completion item

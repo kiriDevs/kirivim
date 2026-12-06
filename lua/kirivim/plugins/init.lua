@@ -19,6 +19,7 @@ require("lazy").setup({
     { import = "kirivim.plugins.linting" },
     { import = "kirivim.plugins.syntax" },
     { import = "kirivim.plugins.telescope" },
+    { import = "kirivim.plugins.filetree" },
 
     {
         "lewis6991/gitsigns.nvim",
