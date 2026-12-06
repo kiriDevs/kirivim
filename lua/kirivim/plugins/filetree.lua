@@ -22,9 +22,9 @@ return {
     },
     keys = {
         { "<leader><Tab>t", mkNeotree({ "source=last", "focus" }) };
-        { "<leader>tf", mkNeotree({ "filesystem", "show", "toggle" }) },
+        { "<leader>tf", mkNeotree({ "filesystem", "show", "toggle", "reveal" }) },
         { "<leader>tb", mkNeotree({ "buffers", "show", "toggle" }) },
-        { "<leader>tg", mkNeotree({ "git_status", "show", "toggle" }) },
+        { "<leader>tg", mkNeotree({ "git_status", "show", "toggle", "reveal" }) },
         { "<leader>ts", mkNeotree({ "document_symbols", "show", "toggle" }) },
     },
 }
